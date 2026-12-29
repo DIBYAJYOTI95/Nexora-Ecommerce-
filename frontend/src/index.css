@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-slate-950 text-ink font-sans antialiased overflow-x-hidden; }
+  :focus-visible { outline: 2px solid #0f5c4a; outline-offset: 2px; }
+}
+.glass-panel, .glass-card { background: #fff; border: 1px solid #dde1e2; }
+.glass-input { background: #fff; border: 1px solid #c4cacc; }
+.glass-input:focus { border-color: #0f5c4a; }
